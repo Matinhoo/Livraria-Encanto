@@ -1,0 +1,147 @@
+:root {
+    --vinho: #3b2a27;
+    --rosa-escuro: #ad5c70;
+    --rosa-claro: #d3ad98;
+    --bege: #edd4be;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--vinho);
+    color: var(--bege);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+  header {
+    background-color: var(--rosa-escuro);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+  }
+  
+  .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+  }
+  
+  .menu a {
+    background-color: var(--bege);
+    color: var(--vinho);
+    text-decoration: none;
+    margin: 0 0.4rem;
+    font-weight: bold;
+    padding: 0.5rem 1.2rem;
+    border-radius: 25px;
+    transition: 0.3s ease;
+  }
+  
+  .menu a:hover {
+    background-color: var(--rosa-claro);
+    transform: scale(1.05);
+  }
+  
+  main.descricao-container {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-grow: 1;
+  }
+  
+  .voltar {
+    display: inline-block;
+    margin-bottom: 1rem;
+    text-decoration: none;
+    background-color: var(--rosa-escuro);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s ease;
+  }
+  
+  .voltar:hover {
+    background-color: var(--rosa-claro);
+    color: var(--vinho);
+  }
+  
+  .descricao-conteudo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    background-color: var(--bege);
+    color: var(--vinho);
+    border-radius: 12px;
+    padding: 2rem;
+  }
+  
+  .descricao-img img {
+    max-width: 300px;
+    width: 100%;
+    border-radius: 10px;
+  }
+  
+  .descricao-texto {
+    flex: 1;
+  }
+  
+  .descricao-texto h1 {
+    margin-bottom: 0.5rem;
+    font-size: 2rem;
+    color: var(--rosa-escuro);
+  }
+  
+  .descricao-texto p {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+  }
+  
+  .botao-carrinho {
+    background-color: var(--rosa-escuro);
+    color: white;
+    font-weight: bold;
+    padding: 0.6rem 1.4rem;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .botao-carrinho:hover {
+    background-color: var(--rosa-claro);
+    color: var(--vinho);
+  }
+  
+  footer {
+    background-color: var(--rosa-escuro);
+    text-align: center;
+    padding: 1rem;
+    margin-top: auto;
+  }
+  
+  /* Responsivo */
+  @media (max-width: 768px) {
+    .descricao-conteudo {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  
+    .descricao-texto {
+      width: 100%;
+    }
+  
+    .descricao-img img {
+      max-width: 100%;
+    }
+  }
+  

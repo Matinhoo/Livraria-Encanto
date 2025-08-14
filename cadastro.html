@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cadastro - Livraria Encantada</title>
+  <link rel="stylesheet" href="cadastro.css" />
+</head>
+<body>
+
+    <a href="index.html" class="botao-voltar">Voltar para Home</a>
+
+
+  <h1>Cadastro</h1>
+
+  <form action="processa_cadastro.html" method="post" novalidate>
+    <label for="nome">Nome Completo</label>
+    <input type="text" id="nome" name="nome" required placeholder="Seu nome completo" />
+
+    <label for="email">E-mail</label>
+    <input type="email" id="email" name="email" required placeholder="seu@email.com" />
+
+    <label for="telefone">Telefone</label>
+    <input type="tel" id="telefone" name="telefone" placeholder="(31) 99999-9999" pattern="\(\d{2}\) \d{4,5}-\d{4}" />
+
+    <label for="senha">Senha</label>
+    <input type="password" id="senha" name="senha" required placeholder="Digite sua senha" minlength="6" />
+
+    <label for="senha2">Confirme a Senha</label>
+    <input type="password" id="senha2" name="senha2" required placeholder="Confirme a senha" minlength="6" />
+
+    <button type="submit">Cadastrar</button>
+  </form>
+
+  <div class="footer-text">
+    ✨ © 2025 Livraria Encanto - Todos os direitos reservados ✨
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Produtos - Livraria Encantada</title>
+  <link rel="stylesheet" href="produtos.css" />
+</head>
+<body>
+  <header>
+    <div class="logo"><img src="Logo da Livraria Encantada.png" alt="Livraria Encantada"></div>
+    <nav class="menu">
+      <a href="index.html">Home</a>
+      <a href="quemsomos.html">Quem Somos</a>
+      <a href="contato.html">Contato</a>
+      <a href="cadastro.html">Cadastro</a>
+    </nav>
+    <div class="header-icons">
+      <form action="busca.html" method="get">
+        <input type="text" class="search-bar" name="query" placeholder="Buscar livros..." required />
+      </form>
+      
+      <a href="#carrinho" class="cart-icon">🛒</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="livros">
+      <div class="livro">
+        <div class="livro-img">
+          <img src="https://m.media-amazon.com/images/I/91DZobBc1BL.jpg" alt="Coraline" />
+        </div>
+        <div class="livro-nome">Coraline e o Mundo Secreto <br> R$39,99</div>
+        <form action="#carrinho" method="get">
+          <input type="hidden" name="produto" value="Coraline e o Mundo Secreto" />
+          <button type="submit" class="botao-carrinho">Adicionar ao Carrinho</button>
+        </form>
+      </div>
+
+      <div class="livro">
+        <div class="livro-img">
+          <img src="https://m.media-amazon.com/images/I/81NGvQ0QxdL._UF1000,1000_QL80_.jpg" alt="Battle Royale" />
+        </div>
+        <div class="livro-nome">Battle Royale <br> R$39,99</div>
+        <form action="#carrinho" method="get">
+          <input type="hidden" name="produto" value="Battle Royale" />
+          <button type="submit" class="botao-carrinho">Adicionar ao Carrinho</button>
+        </form>
+      </div>
+
+      <div class="livro">
+        <div class="livro-img">
+          <img src="https://m.media-amazon.com/images/I/710lofykwRL._UF1000,1000_QL80_.jpg" alt="Twin Peaks" />
+        </div>
+        <div class="livro-nome">Twin Peaks: O Diário Secreto de Laura Palmer <br> R$39,99</div>
+        <form action="#carrinho" method="get">
+          <input type="hidden" name="produto" value="Twin Peaks: O Diário Secreto de Laura Palmer" />
+          <button type="submit" class="botao-carrinho">Adicionar ao Carrinho</button>
+        </form>
+      </div>
+      
+      <div class="livro">
+        <div class="livro-img">
+          <img src="https://m.media-amazon.com/images/I/418VLwcUXsL._SY445_SX342_.jpg" alt="O Pequeno Príncipe" />
+        </div>
+        <div class="livro-nome">O Pequeno Príncipe <br> R$29,99</div>
+        <form action="#carrinho" method="get">
+          <input type="hidden" name="produto" value="O Pequeno Príncipe" />
+          <button type="submit" class="botao-carrinho">Adicionar ao Carrinho</button>
+        </form>
+      </div>
+
+      <div class="livro">
+        <div class="livro-img">
+          <img src="https://m.media-amazon.com/images/I/71kxa1-0mfL._AC_UF1000,1000_QL80_.jpg" alt="1984" />
+        </div>
+        <div class="livro-nome">1984 - George Orwell <br> R$34,99</div>
+        <form action="#carrinho" method="get">
+          <input type="hidden" name="produto" value="1984 - George Orwell" />
+          <button type="submit" class="botao-carrinho">Adicionar ao Carrinho</button>
+        </form>
+      </div>
+      <div class="livro">
+        <div class="livro-img">
+          <img src="https://m.media-amazon.com/images/I/51DaS6hNpPL._SY445_SX342_.jpg" alt="O Código Da Vinci" />
+        </div>
+        <div class="livro-nome">O Código Da Vinci — Dan Brown <br> R$47,90</div>
+        <form action="#carrinho" method="get">
+          <input type="hidden" name="produto" value="O Código Da Vinci — Dan Brown">
+          <button type="submit" class="botao-carrinho">Adicionar ao Carrinho</button>
+        </form>
+      </div>
+    
+      <div class="livro">
+        <div class="livro-img">
+          <img src="https://m.media-amazon.com/images/I/51dshL+NV6L._SY445_SX342_.jpg" alt="A Culpa é das Estrelas" />
+        </div>
+        <div class="livro-nome">A volta ao mundo em 80 dias - Júlio Verne <br> R$39,90</div>
+        <form action="#carrinho" method="get">
+          <input type="hidden" name="produto" value="A Culpa é das Estrelas — John Green">
+          <button type="submit" class="botao-carrinho">Adicionar ao Carrinho</button>
+        </form>
+      </div>
+    
+      <div class="livro">
+        <div class="livro-img">
+          <img src="https://m.media-amazon.com/images/I/910D6vtwudL._SY385_.jpg" alt="O Poder do Hábito" />
+        </div>
+        <div class="livro-nome">Os Sonhos de Mateus - João Bonomo <br> R$44,90</div>
+        <form action="#carrinho" method="get">
+          <input type="hidden" name="produto" value="O Poder do Hábito — Charles Duhigg">
+          <button type="submit" class="botao-carrinho">Adicionar ao Carrinho</button>
+        </form>
+      </div>
+    
+      <div class="livro">
+        <div class="livro-img">
+          <img src="https://m.media-amazon.com/images/I/71aFt4+OTOL._AC_UF1000,1000_QL80_.jpg" alt="O Alquimista" />
+        </div>
+        <div class="livro-nome">O Alquimista — Paulo Coelho <br> R$35,90</div>
+        <form action="#carrinho" method="get">
+          <input type="hidden" name="produto" value="O Alquimista — Paulo Coelho">
+          <button type="submit" class="botao-carrinho">Adicionar ao Carrinho</button>
+        </form>
+      </div>
+    
+      <div class="livro">
+        <div class="livro-img">
+          <img src="https://m.media-amazon.com/images/I/719wBynWYZL._SY466_.jpg" alt="Sapiens" />
+        </div>
+        <div class="livro-nome">O Mínimo do Anarcocapitalismo — Paulo Kogos <br> R$52,90</div>
+        <form action="#carrinho" method="get">
+          <input type="hidden" name="produto" value="Sapiens — Yuval Noah Harari">
+          <button type="submit" class="botao-carrinho">Adicionar ao Carrinho</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  
+
+  <footer>
+    ✨ © 2025 Livraria Encanto - Todos os direitos reservados ✨<br />
+    📞 Telefone: (31) 99930-8775<br />
+    📧 Email: contato@livrariaencanto.com
+  </footer>
+
+  <!-- Carrinho -->
+  <div id="carrinho" class="carrinho-container">
+    <a href="#" class="close-carrinho">&times;</a>
+    <h2>Seu Carrinho</h2>
+    <div class="carrinho-lista">
+      <div class="item-carrinho">
+        <span class="item-nome">Coraline e o Mundo Secreto</span>
+        <span class="item-quantidade">Qtd: 1</span>
+        <span class="item-preco">R$39,99</span>
+      </div>
+      <div class="item-carrinho">
+        <span class="item-nome">Battle Royale</span>
+        <span class="item-quantidade">Qtd: 2</span>
+        <span class="item-preco">R$79,98</span>
+      </div>
+    </div>
+    <div class="total-carrinho">
+      <strong>Total: R$119,97</strong>
+    </div>
+    <button class="btn-fechar"><a href="#" style="color:inherit; text-decoration:none;">Fechar Carrinho</a></button>
+  </div>
+</body>
+</html>

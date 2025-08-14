@@ -1,0 +1,192 @@
+:root {
+    --vinho: #3b2a27;
+    --rosa-escuro: #ad5c70;
+    --rosa-claro: #d3ad98;
+    --bege: #edd4be;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--vinho);
+    color: var(--bege);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+  header {
+    background-color: var(--rosa-escuro);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    flex-wrap: wrap;
+  }
+  
+  .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+  }
+
+  .logo img {
+    height: 80px;
+    width: auto;
+  }
+  
+  .menu a {
+    background-color: var(--bege);
+    color: var(--vinho);
+    text-decoration: none;
+    margin: 0 0.4rem;
+    font-weight: bold;
+    padding: 0.5rem 1.2rem;
+    border-radius: 25px;
+    transition: 0.3s ease;
+  }
+  
+  .menu a:hover {
+    background-color: var(--rosa-claro);
+    transform: scale(1.05);
+  }
+  
+  .header-icons {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 0.5rem;
+  }
+  
+  .search-bar {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 20px;
+    background-color: var(--rosa-claro);
+    color: var(--vinho);
+  }
+  
+  .cart-icon {
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: white;
+  }
+  
+  .intro {
+    text-align: center;
+    margin: 2rem auto;
+    max-width: 800px;
+    padding: 0 1rem;
+  }
+  
+  .intro h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: var(--rosa-claro);
+  }
+  
+  .livros {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  
+  .livro {
+    background-color: var(--bege);
+    color: var(--vinho);
+    border-radius: 12px;
+    padding: 1rem;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .livro:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 12px var(--rosa-claro);
+  }
+  
+  .livro-img {
+    width: 100%;
+    aspect-ratio: 3/4;
+    background-color: var(--rosa-claro);
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .livro-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  .livro-nome {
+    margin-top: 0.5rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+  }
+  
+  .botao-carrinho {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 0.6rem 1.4rem;
+    background-color: var(--rosa-escuro);
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .botao-carrinho:hover {
+    background-color: var(--rosa-claro);
+    transform: scale(1.05);
+  }
+  
+  footer {
+    background-color: var(--rosa-escuro);
+    text-align: center;
+    padding: 1rem;
+    margin-top: auto;
+  }
+  
+  /* Responsividade */
+  @media (max-width: 768px) {
+    .menu {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 0.5rem;
+    }
+  
+    .header-icons {
+      justify-content: center;
+      width: 100%;
+      margin-top: 1rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .livros {
+      grid-template-columns: 1fr;
+      padding: 1rem;
+    }
+  
+    .search-bar {
+      width: 100%;
+    }
+  }
+  

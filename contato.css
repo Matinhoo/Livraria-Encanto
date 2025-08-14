@@ -1,0 +1,107 @@
+:root {
+    --marrom-escuro: #4a2c2a;
+    --rosa-claro: #f7d6d0;
+    --bege: #f5ebe0;
+    --rosa-escuro: #ad5c70;
+    --rosa-hover: #d3ad98;
+  }
+  
+  body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--marrom-escuro);
+    color: #fff;
+  }
+
+  .logo img {
+    height: 80px;
+    width: auto;
+  }
+  
+  header {
+    background-color: var(--rosa-escuro);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+  }
+  
+  header .logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+  }
+  
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 0.8rem;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    color: var(--rosa-hover);
+  }
+  
+  .form-container {
+    max-width: 500px;
+    margin: 3rem auto;
+    background-color: var(--bege);
+    color: #000;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  }
+  
+  .form-container h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+  
+  .form-container p {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .form-contato {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-contato label {
+    margin-bottom: 0.3rem;
+    font-weight: bold;
+  }
+  
+  .form-contato input,
+  .form-contato textarea {
+    padding: 0.8rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 1.2rem;
+    font-size: 1rem;
+  }
+  
+  .botao-form {
+    background-color: var(--rosa-escuro);
+    color: #fff;
+    border: none;
+    padding: 0.8rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .botao-form:hover {
+    background-color: var(--rosa-hover);
+    transform: scale(1.05);
+  }
+  
+  footer {
+    background-color: var(--rosa-escuro);
+    text-align: center;
+    padding: 1rem;
+    color: #fff;
+    margin-top: 2rem;
+  }
+  

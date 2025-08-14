@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Resultado da Busca - Livraria Encantada</title>
+  <link rel="stylesheet" href="busca.css"/>
+</head>
+<body>
+  <header>
+    <div class="logo"><img src="Logo da Livraria Encantada.png" alt="Livraria Encantada"></div>
+    <nav class="menu">
+      <a href="index.html">Home</a>
+      <a href="quemsomos.html">Quem Somos</a>
+      <a href="contato.html">Contato</a>
+      <a href="cadastro.html">Cadastro</a>
+    </nav>
+    <div class="header-icons">
+      <form action="busca.html" method="get">
+        <input type="text" class="search-bar" name="query" placeholder="Buscar livros..." required />
+      </form>
+      <a href="#carrinho" class="cart-icon">🛒</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Resultados da busca</h2>
+      <p>Resultados encontrados para sua busca:</p>
+    </section>
+
+    <section class="livros">
+      <!-- Simulando resultado sempre igual -->
+      <div class="livro">
+        <div class="livro-img">
+          <img src="https://m.media-amazon.com/images/I/81NGvQ0QxdL._UF1000,1000_QL80_.jpg" alt="Battle Royale" />
+        </div>
+        <div class="livro-nome">Battle Royale <br> R$39,99</div>
+        <form action="carrinho.html" method="get">
+          <input type="hidden" name="produto" value="Battle Royale">
+          <button type="submit" class="botao-carrinho">Adicionar ao Carrinho</button>
+        </form>
+      </div>
+
+      <div class="livro">
+        <div class="livro-img">
+          <img src="https://m.media-amazon.com/images/I/71kxa1-0mfL._AC_UF1000,1000_QL80_.jpg" alt="1984" />
+        </div>
+        <div class="livro-nome">1984 - George Orwell <br> R$34,99</div>
+        <form action="carrinho.html" method="get">
+          <input type="hidden" name="produto" value="1984 - George Orwell">
+          <button type="submit" class="botao-carrinho">Adicionar ao Carrinho</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    ✨ © 2025 Livraria Encanto - Todos os direitos reservados ✨<br>
+    📞 Telefone: (31) 99930-8775<br>
+    📧 Email: contato@livrariaencanto.com
+  </footer>
+</body>
+</html>
